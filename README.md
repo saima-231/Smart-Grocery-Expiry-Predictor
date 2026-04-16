@@ -1,4 +1,5 @@
 📦 Smart Grocery Expiry Predictor 🥦🥛
+
 A machine learning project that predicts the remaining shelf life of grocery items using factors like food type, quantity, and storage conditions. The goal is to help reduce food waste and improve grocery management.
 
 📌 Project Overview: 
