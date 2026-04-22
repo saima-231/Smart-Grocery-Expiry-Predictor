@@ -8,6 +8,7 @@ Food waste often occurs because people are unsure how long groceries remain fres
 This project uses machine learning to estimate the days until expiry of grocery items based on purchase details and storage conditions.
 
 🎯 Objectives: 
+
 Analyze factors affecting food spoilage
 Perform data preprocessing and EDA
 Train a Linear Regression model
