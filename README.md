@@ -5,9 +5,7 @@ A machine learning project that predicts the remaining shelf life of grocery ite
 📌 Project Overview: Food waste often occurs because people are unsure how long groceries remain fresh.
 This project uses machine learning to estimate the days until expiry of grocery items based on purchase details and storage conditions.
 
-🎯 Objectives: 
-
-Analyze factors affecting food spoilage
+🎯 Objectives: Analyze factors affecting food spoilage
 Perform data preprocessing and EDA
 Train a Linear Regression model
 Compare performance with KNN
