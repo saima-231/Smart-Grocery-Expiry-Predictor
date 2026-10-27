@@ -61,5 +61,4 @@ Include temperature and humidity data
 Use larger datasets
 Try advanced models like Random Forest or XGBoost
 
-📌 Conclusion: 
-This project demonstrates how machine learning can help predict food expiry and reduce household food waste.
+📌 Conclusion: This project demonstrates how machine learning can help predict food expiry and reduce household food waste.
